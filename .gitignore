@@ -1,0 +1,6 @@
+save.txt
+.vs/
+Debug/
+Release/
+*.exe
+*.obj
